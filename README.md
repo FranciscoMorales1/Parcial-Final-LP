@@ -1,7 +1,7 @@
 
 ---
 
-## **Función conceptual `GenerarEDTSSQL()`**
+## **1) Función conceptual `GenerarEDTSSQL()`**
 
 ```
 func GenerarEDTSSQL():
